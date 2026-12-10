@@ -1,0 +1,15 @@
+{
+  "name": "dm-engine",
+  "private": true,
+  "type": "module",
+  "description": "In-house comment-to-DM engine (ManyChat replacement) for @dubaibachata, on Cloudflare Workers + D1.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute dm-engine --remote --file=schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

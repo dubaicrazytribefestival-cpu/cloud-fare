@@ -215,7 +215,7 @@ A weekly approval covers every post in that week's review page with the times an
 
 Follow `references/communication-playbook.md`.
 - Every post's CTA uses a DM keyword that has a script in the playbook. If a new keyword is needed, write its script first and tell the owner to add it to Instagram's automated responses.
-- Instagram DMs and WhatsApp are not reachable from here. Claude writes and updates the scripts and quick replies; the owner pastes them into Instagram automations and WhatsApp Business once.
+- Comment-to-DM runs on our own engine: use the `dm-autopilot` skill to add each new keyword to `automation/dm-engine/src/flows.js` (tests enforce the copy rules) and include DM stats in the Monday run. WhatsApp is not reachable from here; the owner keeps the WhatsApp quick replies.
 - Monthly: ask for counts per WhatsApp label (New lead, Trial booked, Attended trial, Package, Missed 2, Graduated, Festival interest) and report trial → package, Foundation → Improvers, and students active after 90 days.
 
 ### D. Monthly report (first Monday of the month)
@@ -238,7 +238,7 @@ Known data gap: for some accounts IGPD2 returns followers but no posts at all (e
 
 ## Guardrails
 
-- No publishing, scheduling, commenting or paid generation without owner approval: a weekly "approve week N", a per-post yes, or the enabled Reply Bank for simple comments. Paid generation (Higgsfield credits, ManyChat) always needs a separate yes.
+- No publishing, scheduling, commenting or paid generation without owner approval: a weekly "approve week N", a per-post yes, or the enabled Reply Bank for simple comments. Paid generation (Higgsfield credits) always needs a separate yes. Deploying the DM engine or switching DRY_RUN off needs the owner's yes.
 - No invented numbers, prices, testimonials or dates.
 - Heritage: follow "Heritage and naming stance" above. Never call other dances "styles of bachata". (The line "Bachata is Dominican" is PAUSED in reels, see above.)
 - The Supermetrics trial ends 13 Nov 2026. If calls return TRIAL_EXPIRED, stop and tell the owner; a paid plan must include "AI Chats".

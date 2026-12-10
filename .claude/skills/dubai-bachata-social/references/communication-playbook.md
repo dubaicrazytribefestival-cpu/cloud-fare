@@ -7,14 +7,14 @@ Posts create attention. This stage turns attention into bookings and keeps stude
 | Stage | Channel | Run by | Owner effort |
 |---|---|---|---|
 | 1. Comment | Instagram comments | Claude drafts weekly via Supermetrics; Reply Bank mode posts approved templates automatically | Approve the Reply Bank once |
-| 2. DM keyword | Instagram DMs | Instagram's own automations (keyword replies), set up once with the scripts below | 20 min one-time setup |
+| 2. DM keyword | Instagram DMs | DM engine (`dm-autopilot`): comment or DM keyword → instant DM + WhatsApp link tagged with the keyword | Approve new keywords with the week |
 | 3. Booking | WhatsApp | The owner or a team member, using saved quick replies | Seconds per lead |
 | 4. First class | WhatsApp | Quick replies: reminder, after-class follow-up | Seconds per student |
 | 5. Package and level | WhatsApp + class | Quick replies at week 1, week 4 and graduation | Seconds per student |
 | 6. Retention | WhatsApp | Missed-class nudge after 2 missed classes | Seconds per student |
 | 7. Advocacy | WhatsApp + Instagram | Review, bring-a-friend and festival invites | Seconds per student |
 
-Instagram DMs cannot be read or sent from this workspace (the Supermetrics connection covers posts and comments only). DM automation therefore lives in Instagram's own settings: Meta Business Suite → Inbox → Automations, or the Instagram app → Settings → Business tools → Automated responses. For "Comment KEYWORD and we'll DM you" posts, the paid tool ManyChat can send the DM automatically; that is the owner's call.
+"Comment KEYWORD and we'll DM you" now runs on our own engine (`automation/dm-engine`, skill `dm-autopilot`), which replaces ManyChat and Instagram's native keyword replies. The scripts below are mirrored in `automation/dm-engine/src/flows.js`; change both together. Until the engine is live, paste them into Meta Business Suite → Inbox → Automations.
 
 ## 1. Comment Reply Bank (owner approves once, then Claude posts these automatically)
 

@@ -1,0 +1,25 @@
+name = "dm-engine"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+GRAPH_HOST = "https://graph.instagram.com"
+GRAPH_VERSION = "v24.0"
+IG_USER_ID = "REPLACE_WITH_IG_PROFESSIONAL_ACCOUNT_ID"
+DRY_RUN = "true"            # flip to "false" only after the test checklist passes
+MAX_DM_PER_HOUR = "150"     # self-imposed cap, well under Meta's limit; overflow is queued
+MAX_PUBLIC_REPLY_PER_HOUR = "60"
+
+# Secrets (set with `wrangler secret put NAME`, never commit):
+#   META_APP_SECRET   App secret, used to verify X-Hub-Signature-256
+#   VERIFY_TOKEN      Any random string, also pasted into the Meta webhook setup
+#   IG_ACCESS_TOKEN   Long-lived Instagram token (60 days). Auto-refreshed by cron and stored in D1.
+#   ADMIN_TOKEN       Bearer token for /admin/* endpoints
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dm-engine"
+database_id = "REPLACE_AFTER_wrangler_d1_create"
+
+[triggers]
+crons = ["*/5 * * * *"]   # drains the queue, retries failures, refreshes the token when due
