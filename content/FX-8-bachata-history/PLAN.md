@@ -52,3 +52,28 @@ Pinned comment: "Every Foundation class with Saj & Emi starts with this music: S
 - Look: cream editorial (Cream #F3EDE2, Ink, one Coral #EF7768 accent), Anton captions word-by-word
 - 9:16, ~45 s, 2–3 Muse Video 2.0 takes + 1 music bed. Paid: needs owner yes.
 - Collab: @sajknightsbachata + @dance_dubai_videos · Post 7 PM Dubai · Heritage topic: check comments within 2 h
+
+## Old series: what actually went out (pulled 18 Dec)
+
+| Reel | Posted | Plays | Likes | Comments | Notes |
+|---|---|---|---|---|---|
+| Part 1, origin story (DdTvz7iMJ4A) | 15 Sep | 1,556 | 7 | 0 | Animated, no presenter. 4 collabs |
+| Part 2, "The Music going global" (DdeluSCMni-) | 19 Sep | 956 | 3 | 0 | Guitars, bongo, güira. Part 3 "the dance takes over" was promised but never posted |
+
+Part 2 lost 39% of Part 1's plays. Engagement was under 0.5% on both.
+
+**Why it underperformed**
+1. **The caption weakened the reel's credibility.** "Loosely inspired… creative liberty… don't come for us historians" told viewers that the history might be wrong. On a heritage topic, that invites the kind of backlash FX-6 got.
+2. **The reels were animated and had no presenter**, so viewers had no face to trust and no reason to follow.
+3. **"Part 1 of 3" was announced in the caption, not on screen.** Viewers watching on mute never saw it, so there was no open loop to bring them back for Part 2.
+4. **Part 3 was never posted**, which broke the promise made in Part 1.
+5. **There was no comment keyword**, so the reels had no CTA and comments stayed at 0.
+6. **Part 1's caption used 🇩🇴**, which is now paused under our rules.
+
+**The new plan keeps the old Part 1 and Part 2 topics**, since Part 2 is the reference. Changes:
+- Saj's avatar presents on camera.
+- Every claim is fact-checked, and the caption has no disclaimer.
+- "PART 1/2" appears on screen in the first frame.
+- Part 1 ends on a cliffhanger into Part 2.
+- Both reels use the comment keyword ROOTS.
+- Two parts only, with no third part promised.
