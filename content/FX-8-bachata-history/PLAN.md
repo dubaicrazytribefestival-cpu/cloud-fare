@@ -77,3 +77,53 @@ Part 2 lost 39% of Part 1's plays. Engagement was under 0.5% on both.
 - Part 1 ends on a cliffhanger into Part 2.
 - Both reels use the comment keyword ROOTS.
 - Two parts only, with no third part promised.
+
+## Hook bank v2 (18 Dec): 12 per part, ranked
+
+Rules: ≤12 words; on-screen text (OST) ≤5 words; works on mute; facts from the fact-check list only; no flags; no "styles"; no "Bachata is Dominican" line.
+
+### Part 1: Roots
+| # | Hook (VO) | OST | Angle |
+|---|---|---|---|
+| 1 ★ | The dance you love was once too "low class" for radio. | TOO "LOW CLASS" FOR RADIO | Conflict + about the viewer |
+| 2 ★ | Bachata used to be called the music of bitterness. | MUSIC OF BITTERNESS | Curiosity |
+| 3 ★ | 3 things nobody tells you about where bachata comes from. | 3 THINGS NOBODY TELLS YOU | Number (our proven countdown format) |
+| 4 | Bachata didn't mean a dance. It meant a party. | IT MEANT A PARTY | Contrarian |
+| 5 | Why does every bachata song sound heartbroken? | WHY SO HEARTBROKEN? | Question |
+| 6 | 60 years ago, nobody wanted to hear this music. | NOBODY WANTED THIS | Open loop |
+| 7 | Before Dubai's dance floors, bachata lived in corner bars. | BEFORE DUBAI: CORNER BARS | Local |
+| 8 | Stop learning bachata steps before you know this. | KNOW THIS FIRST | Mistake |
+| 9 | If you dance bachata, you should know its old nickname. | ITS OLD NICKNAME | If-you |
+| 10 | Watch this before your first bachata class. | WATCH BEFORE CLASS | Beginner |
+| 11 | The saddest music in the Caribbean became a worldwide dance. | SADDEST → WORLDWIDE | Result-first |
+| 12 | This music was born from heartbreak, guitars and bolero. | BORN FROM HEARTBREAK | Story |
+
+### Part 2: Going global
+| # | Hook (VO) | OST | Angle |
+|---|---|---|---|
+| 1 ★ | Ignored by radio. Then it won a Grammy. | IGNORED → GRAMMY | Result-first + proof |
+| 2 ★ | That "low class" music ended up filling stadiums. | LOW CLASS → STADIUMS | Continues Part 1's story |
+| 3 ★ | Can you hear all 5 instruments in this song? | SPOT ALL 5? | Challenge (drives comments) |
+| 4 | One album in 1990 changed bachata forever. | ONE ALBUM. 1990. | Curiosity |
+| 5 | How a heartbreak sound from the Caribbean reached Dubai. | CARIBBEAN → DUBAI | Local |
+| 6 | UNESCO calls bachata world heritage. Here's why. | WORLD HERITAGE. WHY? | Authority |
+| 7 | 5 instruments. That's all bachata needs. | ONLY 5 INSTRUMENTS | Number |
+| 8 | From corner bars to stadiums in about 40 years. | BARS → STADIUMS | Transformation |
+| 9 | You've heard this sound at every Dubai Latin night. | YOU KNOW THIS SOUND | About the viewer |
+| 10 | The guitar switch that took bachata worldwide. | THE GUITAR SWITCH | Curiosity |
+| 11 | Part 2: how the music nobody wanted took over. | PART 2 | Series open loop |
+| 12 | Nobody wanted this music. Now the world dances to it. | NOBODY → EVERYBODY | Contrast |
+
+### A/B (step 2)
+- **Part 1: #1 beats #2.** It names a conflict and a villain (radio), and "you" puts the viewer in the story. The claim lands by the word "class", about 1.3 s in. Post #2 as the Trial Reel.
+- **Part 2: #1 beats #2.** The Grammy is concrete proof and pays off Part 1's "low class" setup. Post #3 ("Spot all 5?") as the Trial Reel to test whether it brings comments.
+
+### Virality timeline (winners)
+- **P1 0.0 s:** Saj already mid-sentence, old radio prop in frame, OST on screen.
+- **P1 0.5 s:** "The dance you love…"
+- **P1 1.3 s:** "…too low class" lands; coral underline.
+- **P1 3.0 s:** a sepia guitar trio cutaway and "1960s · Dominican Republic".
+- **P2 0.0 s:** a radio-off click, then a cut.
+- **P2 0.4 s:** "Ignored by radio."
+- **P2 1.4 s:** "Then it won a Grammy."
+- **P2 3.0 s:** "Bachata Rosa · 1990".
