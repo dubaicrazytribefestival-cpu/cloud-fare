@@ -1,17 +1,21 @@
 # FX-8 · Bachata history in 45 seconds · @dubaibachata
 Status: DRAFT, needs owner approval (heritage topic + paid Higgsfield Shorts Studio run)
 
-## Why v1 (Higgsfield) likely underperformed — fix list
-| Common failure | Fix in v2 |
-|---|---|
-| Opens on context ("Bachata started in...") — no reason to stay | Open on tension: the music was once looked down on |
-| Pretty AI scenes, no person talking | One consistent presenter talking to camera (Shorts Studio) — faces hold retention |
-| Timeline lecture, equal weight on every year | 4 beats only, each with ONE visual object + ONE on-screen word |
-| No payoff / no CTA | Lands on "and that's the music you'll dance to in your first class" + DM keyword ROOTS |
-| Heritage risk (FX-6 backlash) | Music history only. No styles, no branches, no ranking, no speaking for Dominicans |
+## Why v1 underperformed (source: Drive "Dubai_Bachata_History_Research_Designer_Reel_Brief.md", 9 Nov)
+v1 = "Bachata: The Roots & The Branches", 50-60 s, AI crowd/instrument scenes + VO.
+| v1 choice | Effect | v2 fix |
+|---|---|---|
+| Hook "Before the labels and combinations, bachata was already a living Dominican culture." | Abstract, 12+ words, no tension: scroll-past in <2 s | 8-word curiosity hook with a surprising fact |
+| 0-13 s = context (bolero, Afro-Antillean influences) | Lecture opening, nothing for the viewer | Fact + stakes first, context in one line |
+| 43-50 s "These labels are a learning map, not five equal historical origins" | Disclaimer mid-reel, defensive, kills retention; reopened the FX-6 styles debate | Drop the styles/branches topic entirely. Music history only |
+| No person on camera, staged AI crowds | No face to trust, looks like stock | Saj avatar talking to camera + cut-in visuals |
+| 60 s, 7 beats | Too long for a cold audience | ~40 s, 5 beats, one object + one word each |
+| CTA "DM START" | Hard sell on an educational reel | Soft keyword ROOTS (DM sends the story, then the class) |
+Fact-check rules carried over from the brief: no single inventor or exact origin date as fact; "bachata" first meant a lively gathering (UNESCO); bolero + Afro-Antillean roots; music history is not proof of dance-step dates; UNESCO 2019 listed the music AND dance; Dominican bachata is a living, evolving tradition (never "old version").
 
 ## Hooks (ranked) — virality-checked: moving frame 0, works on mute, ≤10 words
 1. **"Bachata used to be called the music of bitterness."** ← pick (curiosity + contrast)
+1b. "Bachata first meant 'a party', not a dance." (UNESCO-backed, strong #2)
 2. "This music was once too 'low class' for radio."
 3. "Your favourite bachata song has a 60-year backstory."
 4. "Why every bachata song sounds heartbroken."
@@ -22,10 +26,10 @@ A/B: #1 main reel, #2 as Instagram Trial Reel within 24 h.
 | Time | Spoken (VO) | On-screen text | Insert visual |
 |---|---|---|---|
 | 0.0–3 | "Bachata used to be called the music of bitterness." | MUSIC OF BITTERNESS | presenter close, acoustic guitar slams into frame |
-| 3–12 | "It grew in the 1960s in the Dominican Republic — guitars, heartbreak, and songs played in neighbourhood bars." | DOMINICAN REPUBLIC · 1960s | paper-cut map, small-town bar at night |
+| 3–12 | "The word first meant a lively get-together. In the Dominican Republic, the music grew from bolero, guitars and heartbreak, mostly in the 1960s." | DOMINICAN REPUBLIC · 1960s | paper-cut map, small-town bar at night |
 | 12–20 | "For years radio ignored it. People called it amargue — bitter music." | "AMARGUE" | radio dial skipping past it |
 | 20–28 | "Then electric guitars arrived, and in 1990 Juan Luis Guerra's Bachata Rosa took it worldwide." | BACHATA ROSA · 1990 | record spinning, guitar plugs in |
-| 28–36 | "In the 2000s Aventura and Romeo Santos filled stadiums. In 2019, UNESCO named it world heritage." | UNESCO · 2019 | stadium lights, certificate stamp |
+| 28–36 | "In the 2000s Aventura and Romeo Santos filled stadiums. In 2019, UNESCO listed the music and dance of Dominican bachata as world heritage, and it's still evolving today." | UNESCO · 2019 | stadium lights, certificate stamp |
 | 36–45 | "Five instruments: two guitars, bass, bongo, güira. That's the music you'll dance to in your first class. Comment ROOTS and I'll send you the full story." | COMMENT "ROOTS" | the 5 instruments line up, cream end card |
 
 Facts used (verifiable): first recordings 1962 (José Manuel Calderón); "amargue"; Blas Durán electric guitar (late 80s); Bachata Rosa 1990 (Grammy 1992); Aventura "Obsesión" 2002; UNESCO Intangible Cultural Heritage Dec 2019.
