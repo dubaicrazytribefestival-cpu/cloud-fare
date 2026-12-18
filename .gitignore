@@ -1,0 +1,3 @@
+# Scrolltide build library: licence forbids redistribution (public repo). Re-fetch from github.com/scrolltide/ai-studio-skill
+.claude/skills/scrolltide-ai-studio/library/*
+!.claude/skills/scrolltide-ai-studio/library/INDEX.md
