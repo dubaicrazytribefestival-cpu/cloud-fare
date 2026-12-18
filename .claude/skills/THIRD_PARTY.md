@@ -19,7 +19,7 @@ Installed as full skill folders (instructions plus their scripts), since these s
 |---|---|---|---|
 | `antialgorithm/` | https://github.com/mankidev/antialgorithm | MIT | c40b602 (18 Dec 2026) |
 | `scrolltide-ai-studio/` | https://github.com/scrolltide/ai-studio-skill | MIT for the skill; `library/` builds are under Scrolltide's own terms and are **not committed** (public repo, no redistribution). Re-fetch them from the source repo. | c8f31ea (3 Dec 2026) |
-| `visualize/` | https://github.com/careerhackeralex/visualize | MIT | 3010770 (6 Mar 2026) |
+| `visualize/` | https://github.com/Aaryan1524/Visualize (the one shown in Felix's reel; replaced careerhackeralex/visualize) | MIT | b4811cf (14 Dec 2026). The 117 MB `gallery/` and most of `examples/` were left out; the 5 reference examples SKILL.md names are kept. Needs Node 24+ and `npm install` inside the folder. |
 | `shorts/` | https://github.com/AgriciDaniel/claude-shorts | MIT | a369fad (10 Apr 2026) |
 | `sprite-stacking/` | https://github.com/danielwh2/sprite-stacking | MIT | d375859 (17 Dec 2026) |
 
